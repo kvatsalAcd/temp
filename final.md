@@ -3,7 +3,7 @@
 Type: GET 
 ```
 
-# ✅ **Request**
+## ✅ **Request**
 
 ### **Headers**
 
@@ -87,7 +87,7 @@ None.
 Type: GET 
 ```
 
-# ✅ **Request**
+## ✅ **Request**
 
 ### **Headers**
 
@@ -163,7 +163,7 @@ None.
 Type: GET 
 ```
 
-# ✅ **Request**
+## ✅ **Request**
 
 ### **Headers**
 
@@ -207,7 +207,7 @@ Type: GET
 ```
 ---
 
-# ✅ **Request**
+## ✅ **Request**
 
 ### **Headers**
 
@@ -244,13 +244,13 @@ None.
 
 
 # API for User Pathways 
+
+## ✅ **Request**
+
 ```
 Type: GET 
 ```
 
-## **Purpose**
-
-Retrieve all *User Pathways* available to every user in the system.
 
 ### **Headers**
 
@@ -303,6 +303,9 @@ None.
 
 
 # API for Global Pathways
+
+## ✅ **Request**
+
 ```
 Type: GET 
 ```
@@ -354,4 +357,5 @@ None.
     }
   ]
 }
+
 ```
